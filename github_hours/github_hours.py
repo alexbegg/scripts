@@ -9,10 +9,13 @@ import threading
 import time as time_module
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, time, timedelta, timezone
+from dotenv import load_dotenv
 from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 import requests
+
+load_dotenv()
 
 GITHUB_API = "https://api.github.com"
 PT = ZoneInfo("America/Los_Angeles")

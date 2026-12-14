@@ -29,13 +29,11 @@ This does **not** account for time the user is out of office (PTO, sick days, me
 pip install -r requirements.txt
 ```
 
-2. Set a GitHub personal access token with permission to search commits in the target org:
+2. Add a GitHub personal access token with permission to search commits in the target org in a `.env` file, it will be loaded using `python-dotenv`.
 
-```bash
-export GITHUB_TOKEN=your_token_here
 ```
-
-You can also put `GITHUB_TOKEN=...` in a `.env` file and load it into your shell by running `export $(xargs < .env)` before running the script (the script reads the token from the environment).
+GITHUB_TOKEN=your_token_here
+```
 
 ## Usage
 
